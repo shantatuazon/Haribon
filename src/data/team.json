@@ -1,0 +1,73 @@
+[
+  {
+    "id": "shanta",
+    "profile": {
+      "fullName": "Shanta Tuazon",
+      "role": "3rd Year BSIT Student, IT Infrastructure",
+      "location": "Angeles City, Central Luzon, Philippines",
+      "email": "tuazon.shanta@student.auf.edu.ph",
+      "github": "https://github.com/aishk-afk",
+      "linkedin": "https://www.linkedin.com/in/shanta-tuazon-1a0b4b1b9/",
+      "photo": ""
+    },
+    "aboutMe": {
+      "story": "I'm a junior-year BS Information Technology student at Angeles University Foundation, who is interested in learning new things. I enjoy spending time learning things that I find interesting, spending time alone, or with my family and friends. I also enjoy listening to music, and watching random stuff online."
+    }
+  },
+  {
+    "id": "elisha",
+    "profile": {
+      "fullName": "Elisha N. Tabual",
+      "role": "3rd Year BSIT Student, IT Infrastructure",
+      "location": "Angeles City, Central Luzon, Philippines",
+      "linkedin": "https://www.linkedin.com/in/elisha-tabual-97ab623b1?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "github": "https://github.com/LshTbl",
+      "photo": ""
+    },
+    "aboutMe": {
+      "story": "I'm a third-year BSIT student at Angeles University Foundation (section BSIT-3B), and I specialize in IT Infrastructure. Outside of school I like playing volleyball, watching anime and K-drama, and playing musical instruments. I love spending time with my family and friends, and I love kids, a feeling that grew stronger as I became more involved in my church's children's outreach ministry. I also enjoy taking care of animals, especially cats and dogs."
+    }
+  },
+  {
+    "id": "kaith",
+    "profile": {
+      "fullName": "Kaith Neilson Dizon",
+      "role": "3rd Year BSIT Student, IT Infrastructure",
+      "location": "Angeles City, Central Luzon, Philippines",
+      "email": "",
+      "github": "",
+      "photo": ""
+    },
+    "aboutMe": {
+      "story": "I'm a junior-year BS Information Technology student at Angeles University Foundation, on the Technopreneurship track under the IT Infrastructure specialization, and the founder of Tahimik Corner. I'm learning to build things with code, and to build things for people. I like slow mornings, quiet gaming sessions, chill music while reading and studying, and a nice cup of coffee in a quiet café. I also enjoy singing and dancing, whether it's K-pop, pop, or a little bit of classical."
+    }
+  },
+  {
+    "id": "exequiel",
+    "profile": {
+      "fullName": "Exequiel Lingad",
+      "role": "3rd Year BSIT Student, IT Infrastructure",
+      "location": "Angeles City, Central Luzon, Philippines",
+      "email": "",
+      "github": "",
+      "photo": ""
+    },
+    "aboutMe": {
+      "story": "I'm an Information Technology student with a passion for learning, technology, and discovering new possibilities. My journey is about developing my skills, embracing challenges, and growing a little more every day. Outside of tech, I find inspiration in volleyball, music, cats, and everyday moments."
+    }
+  },
+  {
+    "id": "anthea",
+    "profile": {
+      "fullName": "Anthea Tuazon",
+      "role": "3rd Year BSIT Student, IT Infrastructure",
+      "location": "Angeles City, Central Luzon, Philippines",
+      "email": "tuazon.anthea@student.auf.edu.ph",
+      "github": "https://github.com/Codavu5020",
+      "photo": ""
+    },
+    "aboutMe": {
+      "story": "I'm a student who likes trying new things to see what sticks. Coding started as a class requirement, but building a website that could actually help a non-profit made it feel more real. Ask me what I want to do after school and I'll probably say \"I'm still working on it.\" What I do know is that I enjoy building things, solving problems, and working with a team. This project was a big step for me, and it helped me figure out what I like, even though I haven't picked a path yet. For now I'm focused on learning as much as I can, one project at a time."
+    }
+  }
+]
